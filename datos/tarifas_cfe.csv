@@ -1,0 +1,6 @@
+﻿tarifa,escenario,concepto,precio_MXN_kWh,fuente
+9-CU,riego,Energía dentro de la cuota energética asignada,0.76,CFE2026_9CU (diciembre 2026)
+9-N,riego,Energía diurna dentro de la cuota energética,0.76,CFE2026_9N (diciembre 2026)
+9-N,riego,Energía nocturna (00:00 a 08:00) dentro de la cuota energética,0.38,CFE2026_9N (diciembre 2026)
+GDMTO,agua_potable,"Energía, media tensión ordinaria, división Bajío",1.487,CFE2026_GDMTO (diciembre 2026)
+PDBT,agua_potable,"Energía, baja tensión hasta 25 kW, división Bajío",3.719,CFE2026_PDBT (diciembre 2026)

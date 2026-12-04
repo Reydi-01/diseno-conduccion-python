@@ -1,0 +1,6 @@
+﻿parametro,valor,unidad,descripcion,fuente
+g,9.81,m/s2,Aceleración de la gravedad,valor estándar
+eficiencia_bomba,0.75,-,Eficiencia de referencia del conjunto motor-bomba; se sustituye por la del equipo cuando se conoce,CONAGUA2015_L10 ejemplo 3.4
+separacion_valvulas_aire,1000.0,m,Separación máxima entre válvulas de aire en tramos largos (MAPAS: 500 a 1000 m),CONAGUA2015_L10 secc. 3.1.4
+celeridad_agua,1425.0,m/s,Celeridad de la onda en agua sin deformación de la tubería (a0),CONAGUA2015_L11 ec. 1.1
+modulo_elasticidad_agua,2.074,GPa,Módulo de elasticidad volumétrico del agua,CONAGUA2015_L11 secc. 1.2

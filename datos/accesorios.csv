@@ -1,0 +1,17 @@
+﻿clave,accesorio,K,en_linea,min_agua_potable,min_riego,ubicacion,fuente_K,fuente_minimo
+entrada_ras,"Entrada desde depósito, conexión a ras de la pared",0.5,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+entrada_abocinada,"Entrada desde depósito, conexión abocinada",0.05,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+salida_deposito,Salida de tubería a depósito,1.0,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+codo_90_corto,"Codo de 90 grados, radio corto (r/D = 1)",0.9,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+codo_90_mediano,"Codo de 90 grados, radio mediano (K entre 0.75 y 0.80)",0.8,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+codo_90_largo,"Codo de 90 grados, radio largo (r/D = 1.5)",0.6,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+codo_45,Codo de 45 grados (K entre 0.40 y 0.42),0.42,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+te_paso_directo,"Te, paso directo",0.3,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+te_salida_lateral,"Te, salida lateral",1.8,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+union,Unión,0.3,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+valvula_compuerta,Válvula de compuerta completamente abierta,0.2,True,1,1,"Descarga de la bomba, para aislar el equipo",CONAGUA2015_L10 tabla 3.2,CONAGUA2015_L10 secc. 3.1.4 (agua potable); NRCS2024_CPS430 (riego)
+valvula_check,Válvula check completamente abierta,2.5,True,1,1,"Descarga de la bomba, para impedir el flujo inverso",CONAGUA2015_L10 tabla 3.2,CONAGUA2015_L10 secc. 3.1.4 (agua potable); NRCS2024_CPS430 (riego)
+valvula_globo,Válvula de globo completamente abierta,10.0,True,0,0,,CONAGUA2015_L10 tabla 3.2,
+valvula_aire,Válvula de admisión y expulsión de aire (en derivación),0.0,False,1,2,"Puntos altos; en agua potable, además una cada 1000 m; en riego, al inicio y al final de la línea","En derivación, sin pérdida en la línea: CONAGUA2015_L10 secc. 3.1.4",CONAGUA2015_L10 secc. 3.1.4 (agua potable); NRCS2024_CPS430 (riego)
+valvula_desague,Válvula de desagüe (en derivación),0.0,False,1,1,Punto bajo de la conducción,"En derivación, sin pérdida en la línea: CONAGUA2015_L10 secc. 3.1.4",CONAGUA2015_L10 secc. 3.1.4 (agua potable); NRCS2024_CPS430 (riego)
+valvula_alivio,Válvula de alivio de presión (en derivación),0.0,False,1,1,"Descarga de la bomba, protección contra sobrepresión","En derivación, sin pérdida en la línea: CONAGUA2015_L10 secc. 3.1.4",CONAGUA2015_L10 secc. 3.1.4 (agua potable); NRCS2024_CPS430 (riego)

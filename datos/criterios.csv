@@ -1,0 +1,5 @@
+﻿escenario,criterio,valor_min,valor_max,unidad,tipo,fuente
+agua_potable,velocidad,0.3,5.0,m/s,obligatorio,CONAGUA2015_L4 tabla 2.9
+riego,velocidad,0.5,2.5,m/s,obligatorio,GALVAN2020 p. 327 (NMX-O-177-SCFI-2011)
+riego,velocidad,,1.52,m/s,recomendado,NRCS2024_CPS430 p. 2 (5 ft/s)
+ambos,presion_relativa,,1.0,-,obligatorio,CONAGUA2015_L10 secc. 4.2; WAVIN2024_PVC p. 11; PPI2020_ERRATA tabla A.2

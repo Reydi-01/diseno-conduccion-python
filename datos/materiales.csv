@@ -1,0 +1,3 @@
+﻿material,eps_mm,C_hw,n_manning,E_GPa,temp_base_C,temp_max_C,fuente_coeficientes,fuente_E,fuente_temp_max
+PVC,0.0015,150,0.009,2.75,23,60,WAVIN2024_PVC p. 11,CONAGUA2015_L11 tabla 1.1 (límite superior del intervalo 2.40-2.75),CONAGUA2024_RIEGO; WAVIN2024_PVC p. 11
+PEAD,0.0015,150,0.009,1.67,23,60,"PPI2008_CAP6 tabla 2-1, ec. 2-11, tabla 1-15",CONAGUA2015_L11 tabla 1.1 (límite superior del intervalo 0.59-1.67),PPI2008_CAP6 tabla 1-1

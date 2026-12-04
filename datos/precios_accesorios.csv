@@ -1,0 +1,37 @@
+﻿clave_accesorio,DN_mm,precio_MXN_pieza,descripcion,alcance,fuente
+valvula_compuerta,50,1789.93,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 01
+valvula_compuerta,75,2499.2,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 02
+valvula_compuerta,100,3387.15,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 03
+valvula_compuerta,150,5526.54,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 04
+valvula_compuerta,200,9973.71,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 05
+valvula_compuerta,250,15633.98,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 06
+valvula_compuerta,300,20851.81,"Válvula de compuerta, hierro dúctil, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 07
+valvula_check,50,3486.88,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 01
+valvula_check,63,3747.89,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 02
+valvula_check,75,4472.33,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 03
+valvula_check,100,6873.95,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 04
+valvula_check,150,10992.52,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 05
+valvula_check,200,20222.84,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 06
+valvula_check,250,36869.84,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 07
+valvula_check,300,49269.16,"Válvula check (no retorno), 125 psi",suministro puesto en obra,CONAGUA2026_PU clave 8036 08
+valvula_aire,25,1580.48,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 01
+valvula_aire,50,2273.68,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 02
+valvula_aire,75,3858.37,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 03
+valvula_aire,100,5739.33,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 04
+valvula_aire,150,10541.62,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 05
+valvula_aire,200,17679.61,"Válvula de admisión y expulsión de aire, 125 psi","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8024 06
+valvula_alivio,50,13843.9,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 01
+valvula_alivio,63,15175.05,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 02
+valvula_alivio,75,17205.04,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 03
+valvula_alivio,100,24666.11,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 04
+valvula_alivio,150,39734.67,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 05
+valvula_alivio,200,68773.59,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 06
+valvula_alivio,250,107563.14,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 07
+valvula_alivio,300,159610.9,"Válvula de alivio de presión y golpe de ariete, clase 125","suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8027 08
+valvula_desague,50,1789.93,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 01
+valvula_desague,75,2499.2,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 02
+valvula_desague,100,3387.15,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 03
+valvula_desague,150,5526.54,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 04
+valvula_desague,200,9973.71,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 05
+valvula_desague,250,15633.98,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 06
+valvula_desague,300,20851.81,Válvula de compuerta en la derivación de desagüe,"suministro LAB fábrica, precio de lista",CONAGUA2026_PU clave 8072 07
